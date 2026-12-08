@@ -1,0 +1,9 @@
+{
+  "base_url": "http://localhost:11434/v1",
+  "model": "llama3.1",
+  "api_key": "",
+  "extra_headers": {},
+  "temperature": 0.2,
+  "timeout_seconds": 300,
+  "port": 8787
+}
